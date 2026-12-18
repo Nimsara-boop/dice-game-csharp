@@ -1,0 +1,14 @@
+/var/c/DiceGame/bin/Debug/net10.0/DiceGame
+/var/c/DiceGame/bin/Debug/net10.0/DiceGame.deps.json
+/var/c/DiceGame/bin/Debug/net10.0/DiceGame.runtimeconfig.json
+/var/c/DiceGame/bin/Debug/net10.0/DiceGame.dll
+/var/c/DiceGame/bin/Debug/net10.0/DiceGame.pdb
+/var/c/DiceGame/obj/Debug/net10.0/DiceGame.GeneratedMSBuildEditorConfig.editorconfig
+/var/c/DiceGame/obj/Debug/net10.0/DiceGame.AssemblyInfoInputs.cache
+/var/c/DiceGame/obj/Debug/net10.0/DiceGame.AssemblyInfo.cs
+/var/c/DiceGame/obj/Debug/net10.0/DiceGame.csproj.CoreCompileInputs.cache
+/var/c/DiceGame/obj/Debug/net10.0/DiceGame.dll
+/var/c/DiceGame/obj/Debug/net10.0/refint/DiceGame.dll
+/var/c/DiceGame/obj/Debug/net10.0/DiceGame.pdb
+/var/c/DiceGame/obj/Debug/net10.0/DiceGame.genruntimeconfig.cache
+/var/c/DiceGame/obj/Debug/net10.0/ref/DiceGame.dll
